@@ -34,8 +34,5 @@ Explanation: Neither day had all passing health checks.
 
 ## Test Case Input Format
 
-The first line contains an integer, `m`, the number of microservices.
-
-The next line contains an integer, `n`, the number of days reported.
-
-Each of the next `n` lines contains a string of length `m` describing `data[i]`.
+The first parameter contains an integer, `m`, the number of microservices.
+The second parameter is the list of strings of length `m` describing `data[i]`.
