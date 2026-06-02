@@ -8,9 +8,21 @@
 
 def findMaximumStreak(m, data):
     """
-    Type your code here
+    Find the maximum consecutive streak where at least m pipelines are stable.
+    Each string in data represents a day, with 'Y' meaning stable and 'N' meaning unstable.
     """
-    pass
+    max_streak = 0
+    current_streak = 0
+
+    for day in data:
+        stable_count = day.count("Y")
+        if stable_count >= m:
+            current_streak += 1
+            max_streak = max(max_streak, current_streak)
+        else:
+            current_streak = 0
+
+    return max_streak
 
 
 EXAMPLE_TEST_CASES = [
