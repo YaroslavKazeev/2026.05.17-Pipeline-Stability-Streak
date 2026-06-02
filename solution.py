@@ -7,10 +7,22 @@
 
 
 def findMaximumStreak(m, data):
-    """
-    Type your code here
-    """
-    pass
+    max_streak = 0
+    current_streak = 0
+
+    for day in data:
+        is_day_streak = True
+        for char in day:
+            if char != "Y":
+                is_day_streak = False
+                break
+
+        if is_day_streak:
+            current_streak += 1
+            if current_streak > max_streak:
+                max_streak = current_streak
+
+    return max_streak
 
 
 EXAMPLE_TEST_CASES = [
